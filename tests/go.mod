@@ -2,7 +2,7 @@ module terraform-azure-vwan
 
 go 1.26
 
-require github.com/cloudnationhq/az-cn-go-validor v1.19.0
+require github.com/cloudnationhq/az-cn-go-validor v1.20.0
 
 require (
 	github.com/agext/levenshtein v1.2.3 // indirect
